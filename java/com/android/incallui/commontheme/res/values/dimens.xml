@@ -16,6 +16,7 @@
   -->
 
 <resources>
-  <dimen name="incall_end_call_button_size">48dp</dimen>
+  <!-- OxygenOS-style: larger end call button -->
+  <dimen name="incall_end_call_button_size">72dp</dimen>
   <dimen name="incall_call_button_elevation">8dp</dimen>
 </resources>

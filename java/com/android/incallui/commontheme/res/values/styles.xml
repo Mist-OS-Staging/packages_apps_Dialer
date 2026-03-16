@@ -17,19 +17,20 @@
 
 <resources>
 
+  <!-- OxygenOS-style: white text on dark/transparent backgrounds -->
   <style name="Dialer.Incall.TextAppearance" parent="android:TextAppearance.Material">
-    <item name="android:textColor">?android:attr/textColorSecondary</item>
-    <item name="android:textSize">18sp</item>
+    <item name="android:textColor">#CCFFFFFF</item>
+    <item name="android:textSize">16sp</item>
   </style>
 
   <style name="Dialer.Incall.TextAppearance.Large">
-    <item name="android:textColor">?android:attr/textColorPrimary</item>
+    <item name="android:textColor">#FFFFFFFF</item>
     <item name="android:textSize">36sp</item>
     <item name="android:fontFamily">@*android:string/config_bodyFontFamily</item>
   </style>
 
   <style name="Dialer.Incall.TextAppearance.Label">
-    <item name="android:textColor">?android:attr/textColorPrimary</item>
+    <item name="android:textColor">#CCFFFFFF</item>
     <item name="android:textSize">12sp</item>
   </style>
 
@@ -38,15 +39,16 @@
     <item name="android:layout_width">24dp</item>
     <item name="android:layout_marginEnd">8dp</item>
     <item name="android:scaleType">fitCenter</item>
-    <item name="colorControlNormal">?android:attr/textColorSecondary</item>
+    <item name="colorControlNormal">#CCFFFFFF</item>
   </style>
 
+  <!-- OxygenOS-style end call: larger 72dp red circle -->
   <style name="Incall.Button.End" parent="android:Widget.Material.Button">
     <item name="android:background">@drawable/incall_end_call_background</item>
     <item name="android:elevation">8dp</item>
     <item name="android:layout_height">@dimen/incall_end_call_button_size</item>
     <item name="android:layout_width">@dimen/incall_end_call_button_size</item>
-    <item name="android:padding">8dp</item>
+    <item name="android:padding">16dp</item>
     <item name="android:src">@drawable/quantum_ic_call_end_vd_theme_36</item>
     <item name="android:tint">@color/incall_end_call_icon_color</item>
     <item name="android:stateListAnimator">@animator/disabled_alpha</item>

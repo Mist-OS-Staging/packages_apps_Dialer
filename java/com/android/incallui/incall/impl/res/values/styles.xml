@@ -1,25 +1,20 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!--
-  ~ Copyright (C) 2016 The Android Open Source Project
-  ~
-  ~ Licensed under the Apache License, Version 2.0 (the "License");
-  ~ you may not use this file except in compliance with the License.
-  ~ You may obtain a copy of the License at
-  ~
-  ~      http://www.apache.org/licenses/LICENSE-2.0
-  ~
-  ~ Unless required by applicable law or agreed to in writing, software
-  ~ distributed under the License is distributed on an "AS IS" BASIS,
-  ~ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
-  ~ See the License for the specific language governing permissions and
-  ~ limitations under the License
-  -->
-
 <resources>
+  <!-- OxygenOS color palette -->
+  <!-- incall_background is defined in commontheme/res/values/colors.xml -->
+  <color name="incall_button_bg">#33FFFFFF</color>
+  <color name="incall_button_bg_checked">#FFFFFFFF</color>
+  <color name="incall_button_icon_color">#FFFFFFFF</color>
+  <color name="incall_button_icon_color_checked">#FF1A1A1A</color>
+  <color name="incall_end_call_color">#FFFF3B30</color>
+  <color name="incall_panel_bg">#CC1C1C1E</color>
+  <color name="incall_text_primary">#FFFFFFFF</color>
+  <color name="incall_text_secondary">#CCFFFFFF</color>
 
   <color name="paginator_dot">#FFF</color>
   <color name="paginator_path">#66FFFFFF</color>
 
   <style name="DialpadContainer">
+    <item name="android:background">@color/incall_panel_bg</item>
   </style>
 </resources>

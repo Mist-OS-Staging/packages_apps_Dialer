@@ -51,11 +51,12 @@
     <item>#841F10</item>
   </array>
 
-  <color name="incall_background_gradient_top">@android:color/system_accent1_600</color>
-  <color name="incall_background_gradient_middle">@android:color/system_accent1_500</color>
-  <color name="incall_background_gradient_bottom">@android:color/system_accent1_400</color>
+  <!-- OxygenOS: solid dark background instead of accent color gradient -->
+  <color name="incall_background_gradient_top">#FF1A1A1A</color>
+  <color name="incall_background_gradient_middle">#FF1A1A1A</color>
+  <color name="incall_background_gradient_bottom">#FF1A1A1A</color>
 
-  <color name="incall_background_multiwindow">@android:color/system_accent1_500</color>
+  <color name="incall_background_multiwindow">#FF1A1A1A</color>
 
   <color name="incall_background_gradient_spam_top">#E5A30B0B</color>
   <color name="incall_background_gradient_spam_middle">#D6C01111</color>
@@ -63,7 +64,8 @@
 
   <color name="incall_background_multiwindow_spam">#E9C22E2E</color>
 
-  <color name="incall_button_icon_color">@android:color/black</color>
+  <!-- OxygenOS: white icons on dark background -->
+  <color name="incall_button_icon_color">@android:color/white</color>
 
   <color name="incall_banner_icon_color">@android:color/system_neutral1_900</color>
   <color name="incall_banner_timer_color">@android:color/system_neutral1_800</color>

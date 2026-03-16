@@ -22,6 +22,7 @@
     android:id="@+id/incoming_container"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    android:background="@color/incall_background"
     android:clipChildren="false"
     android:clipToPadding="false"
     android:keepScreenOn="true">
@@ -109,6 +110,7 @@
           android:maxLines="2"
           android:singleLine="false"
           android:textAppearance="@style/Dialer.Incall.TextAppearance.Large"
+          android:textColor="#FFFFFFFF"
           android:textSize="@dimen/answer_contact_name_text_size"
           app:autoResizeText_minTextSize="@dimen/answer_contact_name_min_size"
           tools:ignore="Deprecated"

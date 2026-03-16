@@ -69,4 +69,7 @@
        [CHAR LIMIT=32] -->
   <string name="incall_note_sent">Note sent</string>
 
+  <!-- Label shown below the end call button [CHAR LIMIT=12] -->
+  <string name="incall_label_end_call">End</string>
+
 </resources>

@@ -15,7 +15,8 @@
   ~ limitations under the License
   -->
 
+<!-- OxygenOS: dark icon when checked (white bg), white icon when unchecked (transparent bg) -->
 <selector xmlns:android="http://schemas.android.com/apk/res/android">
-  <item android:color="@color/incall_button_icon_color" android:state_checked="true"/>
-  <item android:color="?android:attr/textColorPrimary"/>
+  <item android:color="#FF1A1A1A" android:state_checked="true"/>
+  <item android:color="#FFFFFFFF"/>
 </selector>

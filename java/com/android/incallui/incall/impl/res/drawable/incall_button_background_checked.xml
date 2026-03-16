@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- OxygenOS-style circular button background (checked/active) -->
 <shape xmlns:android="http://schemas.android.com/apk/res/android"
-  android:shape="oval">
-  <solid android:color="@color/incall_button_background"/>
+    android:shape="oval">
+  <solid android:color="#FFFFFFFF"/>
 </shape>

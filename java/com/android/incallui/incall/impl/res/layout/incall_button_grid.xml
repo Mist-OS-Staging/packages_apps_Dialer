@@ -1,4 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ OxygenOS-style button grid
+  -->
 <FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
   xmlns:app="http://schemas.android.com/apk/res-auto"
   xmlns:tools="http://schemas.android.com/tools"
@@ -7,71 +10,84 @@
   android:layout_marginStart="@dimen/incall_window_margin_horizontal"
   android:layout_marginEnd="@dimen/incall_window_margin_horizontal"
   tools:showIn="@layout/frag_incall_voice">
-  <GridLayout
+
+  <!-- OxygenOS-style frosted glass pill container -->
+  <LinearLayout
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
-    android:layout_gravity="center_horizontal|bottom"
-    android:columnCount="3"
-    android:orientation="horizontal">
-    <com.android.incallui.incall.impl.CheckableLabeledButton
-      android:id="@+id/incall_first_button"
-      android:layout_width="0dp"
-      android:layout_columnWeight="1"
-      android:enabled="false"
-      android:gravity="center"
-      app:incall_labelText="@string/incall_label_mute"
-      tools:background="#FFFF0000"
-      tools:layout_height="@dimen/tools_button_height"
-      tools:layout_width="@dimen/incall_labeled_button_size"/>
-    <com.android.incallui.incall.impl.CheckableLabeledButton
-      android:id="@+id/incall_second_button"
-      android:layout_width="0dp"
-      android:layout_columnWeight="1"
-      android:enabled="false"
-      android:gravity="center"
-      app:incall_labelText="@string/incall_label_dialpad"
-      tools:background="#FFFF0000"
-      tools:layout_height="@dimen/tools_button_height"
-      tools:layout_width="@dimen/incall_labeled_button_size"/>
-    <com.android.incallui.incall.impl.CheckableLabeledButton
-      android:id="@+id/incall_third_button"
-      android:layout_width="0dp"
-      android:layout_columnWeight="1"
-      android:enabled="false"
-      android:gravity="center"
-      app:incall_labelText="@string/incall_label_speaker"
-      tools:background="#FFFF0000"
-      tools:layout_height="@dimen/tools_button_height"
-      tools:layout_width="@dimen/incall_labeled_button_size"/>
-    <com.android.incallui.incall.impl.CheckableLabeledButton
-      android:id="@+id/incall_fourth_button"
-      android:layout_marginTop="@dimen/incall_button_vertical_padding"
-      android:layout_width="0dp"
-      android:layout_columnWeight="1"
-      android:gravity="center"
-      app:incall_labelText="@string/incall_label_add_call"
-      tools:background="#FFFF0000"
-      tools:layout_height="@dimen/tools_button_height"
-      tools:layout_width="@dimen/incall_labeled_button_size"/>
-    <com.android.incallui.incall.impl.CheckableLabeledButton
-      android:id="@+id/incall_fifth_button"
-      android:layout_width="0dp"
-      android:layout_columnWeight="1"
-      android:layout_marginTop="@dimen/incall_button_vertical_padding"
-      android:gravity="center"
-      app:incall_labelText="@string/incall_label_hold"
-      tools:background="#FFFF0000"
-      tools:layout_height="@dimen/tools_button_height"
-      tools:layout_width="@dimen/incall_labeled_button_size"/>
-    <com.android.incallui.incall.impl.CheckableLabeledButton
-      android:id="@+id/incall_sixth_button"
-      android:layout_width="0dp"
-      android:layout_columnWeight="1"
-      android:layout_marginTop="@dimen/incall_button_vertical_padding"
-      android:gravity="center"
-      app:incall_labelText="@string/incall_label_videocall"
-      tools:background="#FFFF0000"
-      tools:layout_height="@dimen/tools_button_height"
-      tools:layout_width="@dimen/incall_labeled_button_size"/>
-  </GridLayout>
+    android:background="@drawable/incall_buttons_panel_background"
+    android:paddingTop="20dp"
+    android:paddingBottom="20dp"
+    android:paddingStart="8dp"
+    android:paddingEnd="8dp"
+    android:orientation="vertical">
+
+    <GridLayout
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:layout_gravity="center_horizontal|bottom"
+      android:columnCount="3"
+      android:orientation="horizontal">
+
+      <com.android.incallui.incall.impl.CheckableLabeledButton
+        android:id="@+id/incall_first_button"
+        android:layout_width="0dp"
+        android:layout_columnWeight="1"
+        android:enabled="false"
+        android:gravity="center"
+        app:incall_labelText="@string/incall_label_mute"
+        tools:layout_height="@dimen/tools_button_height"
+        tools:layout_width="@dimen/incall_labeled_button_size"/>
+
+      <com.android.incallui.incall.impl.CheckableLabeledButton
+        android:id="@+id/incall_second_button"
+        android:layout_width="0dp"
+        android:layout_columnWeight="1"
+        android:enabled="false"
+        android:gravity="center"
+        app:incall_labelText="@string/incall_label_dialpad"
+        tools:layout_height="@dimen/tools_button_height"
+        tools:layout_width="@dimen/incall_labeled_button_size"/>
+
+      <com.android.incallui.incall.impl.CheckableLabeledButton
+        android:id="@+id/incall_third_button"
+        android:layout_width="0dp"
+        android:layout_columnWeight="1"
+        android:enabled="false"
+        android:gravity="center"
+        app:incall_labelText="@string/incall_label_speaker"
+        tools:layout_height="@dimen/tools_button_height"
+        tools:layout_width="@dimen/incall_labeled_button_size"/>
+
+      <com.android.incallui.incall.impl.CheckableLabeledButton
+        android:id="@+id/incall_fourth_button"
+        android:layout_marginTop="@dimen/incall_button_vertical_padding"
+        android:layout_width="0dp"
+        android:layout_columnWeight="1"
+        android:gravity="center"
+        app:incall_labelText="@string/incall_label_add_call"
+        tools:layout_height="@dimen/tools_button_height"
+        tools:layout_width="@dimen/incall_labeled_button_size"/>
+
+      <com.android.incallui.incall.impl.CheckableLabeledButton
+        android:id="@+id/incall_fifth_button"
+        android:layout_width="0dp"
+        android:layout_columnWeight="1"
+        android:layout_marginTop="@dimen/incall_button_vertical_padding"
+        android:gravity="center"
+        app:incall_labelText="@string/incall_label_hold"
+        tools:layout_height="@dimen/tools_button_height"
+        tools:layout_width="@dimen/incall_labeled_button_size"/>
+
+      <com.android.incallui.incall.impl.CheckableLabeledButton
+        android:id="@+id/incall_sixth_button"
+        android:layout_width="0dp"
+        android:layout_columnWeight="1"
+        android:layout_marginTop="@dimen/incall_button_vertical_padding"
+        android:gravity="center"
+        app:incall_labelText="@string/incall_label_videocall"
+        tools:layout_height="@dimen/tools_button_height"
+        tools:layout_width="@dimen/incall_labeled_button_size"/>
+    </GridLayout>
+  </LinearLayout>
 </FrameLayout>

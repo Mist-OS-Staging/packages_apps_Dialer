@@ -38,5 +38,5 @@
   <item
     android:drawable="@drawable/incall_button_background_checked"
     android:gravity="end"
-    android:tint="@color/incall_button_icon"/>
+    android:tint="#FFFFFFFF"/>
 </layer-list>
